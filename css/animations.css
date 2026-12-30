@@ -1,0 +1,31 @@
+/* Elements get these classes from js/animations.js */
+.reveal{transition:opacity .9s cubic-bezier(.2,.75,.2,1),transform .9s cubic-bezier(.2,.75,.2,1),filter .9s}
+.reveal:not(.in).up{opacity:0;transform:translateY(50px)}
+.reveal:not(.in).left{opacity:0;transform:translateX(-60px)}
+.reveal:not(.in).right{opacity:0;transform:translateX(60px)}
+.reveal:not(.in).zoom-in{opacity:0;transform:scale(.8)}
+.reveal:not(.in).pop{opacity:0;transform:scale(.3)}
+.reveal:not(.in).flip{opacity:0;transform:perspective(900px) rotateY(75deg)}
+
+/* heading letters */
+.word{display:inline-block;white-space:nowrap}
+.letter{display:inline-block;transition:opacity .6s,transform .6s cubic-bezier(.2,.75,.2,1)}
+.letters:not(.in) .letter{opacity:0;transform:translateY(.7em) rotate(12deg) scale(.6)}
+.thanks h2.in .letter{animation:wave 3s ease-in-out infinite}
+@keyframes wave{10%{transform:translateY(-.18em)}20%{transform:none}}
+
+/* gentle pulse on "Work with me" */
+.work.in{animation:pulse 2.2s ease-in-out 1.8s infinite}
+@keyframes pulse{50%{opacity:.55}}
+
+/* hover */
+.gallery img,.mockups img,.brand .photo,.pair .photo{transition:transform .5s,filter .5s,opacity .9s}
+.gallery img.in:hover,.mockups img.in:hover,.brand .photo.in:hover,.pair .photo.in:hover{transform:scale(1.04);filter:drop-shadow(0 14px 18px #0003)}
+.logos img{transition:transform .4s,opacity .9s}
+.logos img.in:hover{transform:scale(1.1) rotate(-2deg)}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+  .reveal,.letter{opacity:1!important;transform:none!important}
+}
