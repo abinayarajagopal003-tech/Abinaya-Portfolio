@@ -33,13 +33,25 @@
 .toolbox li::after{content:"";position:absolute;bottom:-9px;width:34px;height:6px;border-radius:50%;background:#0003;animation:shadow 3.6s ease-in-out infinite}
 .toolbox li:nth-child(2) *,.toolbox li:nth-child(2)::after{animation-delay:.45s}
 .toolbox li:nth-child(3) *,.toolbox li:nth-child(3)::after{animation-delay:.9s}
-@keyframes jump{
-  0%,50%,100%{transform:none}
-  6%{transform:scale(1.18,.82)}
-  22%{transform:translateY(-22px) rotateY(180deg)}
-  38%{transform:translateY(0) rotateY(360deg) scale(1.14,.86)}
-  44%{transform:translateY(-5px) rotateY(360deg)}
-  50.01%,100%{transform:none}
+@keyframes jump {
+  0%, 50%, 100% {
+    transform: none;
+  }
+  6% {
+    transform: scale(1.18, .82);
+  }
+  22% {
+    transform: translateY(-22px);
+  }
+  38% {
+    transform: translateY(0) scale(1.14, .86);
+  }
+  44% {
+    transform: translateY(-5px);
+  }
+  50.01%, 100% {
+    transform: none;
+  }
 }
 @keyframes shadow{22%{transform:scale(.5);opacity:.4}38%,100%{transform:none;opacity:1}}
 
