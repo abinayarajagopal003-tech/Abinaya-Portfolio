@@ -40,10 +40,18 @@ nav a:hover,nav a.active{border-color:var(--red)}
 .burger span{display:block;width:22px;height:2px;margin:5px auto;background:#000}
 
 /* ---------- Hero ---------- */
-.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;width:fit-content;max-width:100%;margin:0 auto;padding:var(--head) 16px 0}
+.hero{
+    padding-bottom: 90px !important;
+    padding-top: 230px !important;
+  /* min-height:100vh;min-height:100svh; */
+  display:flex;flex-direction:column;justify-content:center;width:fit-content;max-width:100%;margin:0 auto;padding:var(--head) 16px 0}
 
 @media (max-width:991px) {
-  .hero{min-height:70vh;min-height:70svh;display:flex;flex-direction:column;justify-content:center;width:fit-content;max-width:100%;margin:0 auto;padding:var(--head) 16px 0}
+  .hero{
+    /* min-height:50vh;min-height:50svh; */
+    padding-bottom: 60px !important;
+    padding-top: 160px !important;
+    display:flex;flex-direction:column;justify-content:center;width:fit-content;max-width:100%;margin:0 auto;padding:var(--head) 16px 0}
 }
 .hero p{align-self:flex-end;color:var(--red);font-weight:700;font-size:clamp(1rem,3vw,2.4rem)}
 .hero::after{content:"";width:68%;height:1px;margin-top:40px;background:#a6a5a2}
@@ -78,8 +86,11 @@ nav a:hover,nav a.active{border-color:var(--red)}
 .entry h3{font-size:.95rem}
 
 /* ---------- Section titles ---------- */
-.title{min-height:42vh;display:flex;flex-direction:column;justify-content:center;
+.title{
+  /* min-height:42vh; */
+  display:flex;flex-direction:column;justify-content:center;
   /* align-items:center */
+  margin-bottom: 10px;
 }
 .title h2{font-size:clamp(3rem,8vw,6.5rem)}
 .title p{max-width:520px;font-size:.85rem}
