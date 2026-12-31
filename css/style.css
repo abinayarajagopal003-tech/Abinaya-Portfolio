@@ -87,7 +87,6 @@ nav a:hover,nav a.active{border-color:var(--red)}
 
 /* ---------- Section titles ---------- */
 .title{
-  /* min-height:42vh; */
   display:flex;flex-direction:column;justify-content:center;
   /* align-items:center */
   margin-bottom: 10px;
